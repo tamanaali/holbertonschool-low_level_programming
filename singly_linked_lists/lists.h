@@ -5,6 +5,14 @@
 #include <stdlib.h>
 #include <string.h>
 
+/**
+ * struct list - singly linked list node
+ * @str: string stored in the node
+ * @len: lenght of the string
+ * @next: pointer to the next node
+ *
+ */
+
 typedef struct list
 {
 	char *str;
