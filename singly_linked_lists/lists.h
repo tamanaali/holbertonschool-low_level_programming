@@ -5,7 +5,8 @@
 #include <stdlib.h>
 #include <string.h>
 
-typedef struct list {
+typedef struct list
+{
 	char *str;
 	unsigned int len;
 	struct list *next;
