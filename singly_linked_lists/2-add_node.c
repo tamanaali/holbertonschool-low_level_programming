@@ -1,7 +1,7 @@
 #include "lists.h"
 
 /**
- * add node - adds a new node at the begining of a list_t list
+ * add_node - adds a new node at the begining of a list_t list
  * @head: pointer to the head of the list
  * @str: string to duplicate and store in new node
  *
@@ -25,7 +25,7 @@ list_t *add_node(list_t **head, const char *str)
 	}
 
 	i = 0;
-       while (str[i] != '\0')
+	while (str[i] != '\0')
 	{
 		i++;
 	}
