@@ -5,7 +5,15 @@
 #include <string.h>
 #include <stdio.h>
 
-typedef struct dlistint_s {
+/**
+ * struct dlistint_s - Doubly linked list node
+ * @n: Integer stored in the node
+ * @next: Pointer to the next node in the list
+ * @prev: Pointer to the previous node in the list
+ */
+
+typedef struct dlistint_s
+{
 	int n;
 	struct dlistint_s *next;
 	struct dlistint_s *prev;
