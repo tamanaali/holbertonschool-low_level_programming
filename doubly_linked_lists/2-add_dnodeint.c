@@ -1,9 +1,9 @@
 #include "lists.h"
 
 /**
- * add_node - adds a new node at the begining of a list_t list
+ * dlistint_t - adds a new node at the begining of a doubly linked list
  * @head: pointer to the head of the list
- * @str: string to duplicate and store in new node
+ * @n: integer to store in new node
  *
  * Return: address of new node or NULL
  */
