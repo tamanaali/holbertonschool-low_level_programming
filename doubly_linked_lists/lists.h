@@ -7,7 +7,6 @@
 
 /**
  * struct dlistint_s - Doubly linked list node
- * add_dnodeint - Adds a new node at the beginning of a doubly linked list
  * @n: Integer stored in the node
  * @next: Pointer to the next node in the list
  * @prev: Pointer to the previous node in the list
