@@ -2,6 +2,7 @@
 
 /**
  * dlistint_t - adds a new node at the begining of a doubly linked list
+ * add_dnodeint - Adds a new node at the beginning of a doubly linked list
  * @head: pointer to the head of the list
  * @n: integer to store in new node
  *
